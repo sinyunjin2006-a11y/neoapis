@@ -458,6 +458,7 @@ html[data-world="future"] .hero::before{content:"";position:absolute;inset:0;z-i
     showGate();
   }
   function nextClip(){
+    if(!replay){endIntro();return;}
     si++;
     if(si<seq.length){iv.src=seq[si];var q=iv.play();if(q&&q.catch){q.catch(function(){});}}
     else{endIntro();}
